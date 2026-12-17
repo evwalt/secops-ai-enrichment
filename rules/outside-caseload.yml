@@ -1,0 +1,10 @@
+id: outside-caseload
+title: Access outside assigned caseload
+technique: T1213
+severity: medium
+logic:
+  - action|in: [lookup, view]
+    assigned: false
+    own_account: false
+    same_address: false
+    high_profile: false

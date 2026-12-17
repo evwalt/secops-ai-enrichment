@@ -1,0 +1,53 @@
+controls:
+  - id: AIS-01
+    title: Minimize and redact taxpayer and personal data before any model call
+    mappings: [Pub 1075 FTI, '800-53 SC-28', '800-53 SI-12', '800-53 PT-2', OWASP LLM02]
+    verify: Inspect the model boundary and test identifiers embedded in multiple free-text fields.
+  - id: AIS-02
+    title: "Approved model boundary: FTI only to models inside an approved boundary"
+    mappings: [SAM 5300, '800-53 SA-9', '800-53 SC-7', '800-53 CA-3', Pub 1075]
+    verify: Inspect documented boundary approval and verify outbound enforcement.
+  - id: AIS-03
+    title: Treat log fields and retrieved content as untrusted; defend against prompt injection
+    mappings: ['800-53 SI-10', OWASP LLM01, MITRE ATLAS AML.T0051]
+    verify: Inspect data delimiters and run indirect-injection scenarios with a compromised model.
+  - id: AIS-04
+    title: Schema-constrain and validate model output; deterministic fallback
+    mappings: ['800-53 SI-10', '800-53 SI-15', OWASP LLM05]
+    verify: Validate provider schemas and exercise invalid outputs and unavailable providers.
+  - id: AIS-05
+    title: AI recommends, a person decides consequential actions
+    mappings: ['800-53 AC-6', OWASP LLM06, NIST AI RMF Govern]
+    verify: Approve and override a recommendation and inspect the resulting audit records.
+  - id: AIS-06
+    title: Least-privilege access for AI components and agents
+    mappings: ['800-53 AC-3', '800-53 AC-6']
+    verify: Trace model tools, storage permissions, and the minimum data passed across the boundary.
+  - id: AIS-07
+    title: Tamper-evident audit log of every AI recommendation and human decision
+    mappings: ['800-53 AU-2', '800-53 AU-3', '800-53 AU-9', '800-53 AU-10', '800-53 AU-12', Pub 1075]
+    verify: Verify the chain and detect event edits and truncation against a trusted checkpoint.
+  - id: AIS-08
+    title: Measure detection fidelity before use and on a schedule
+    mappings: ['800-53 CA-7', '800-53 SI-4', NIST AI RMF Measure]
+    verify: Inspect dated results, the truth-labeled method, and the scheduled measurement workflow.
+  - id: AIS-09
+    title: Risk assessment before deployment
+    mappings: [SIMM 5305-F, '800-53 RA-3', NIST AI RMF Map]
+    verify: Inspect the scoped risk assessment and residual risks, and confirm sign-off before deployment.
+  - id: AIS-10
+    title: Adversarial and red-team testing
+    mappings: ['800-53 CA-8', '800-53 RA-5', MITRE ATLAS]
+    verify: Run adversarial tests and inspect the controls exercised.
+  - id: AIS-11
+    title: Vet models, vendors, and AI supply chain
+    mappings: ['800-53 SR-3', '800-53 SR-6', '800-53 SA-9', OWASP LLM03]
+    verify: Inspect model and supplier review evidence, dependency pins, and recorded acceptance.
+  - id: AIS-12
+    title: Incident response for AI failure or misuse
+    mappings: ['800-53 IR-4', '800-53 IR-8']
+    verify: Inspect response ownership, triggers, escalation, evidence retention, and recovery procedures.
+  - id: AIS-13
+    title: Training and documentation for staff who use AI outputs
+    mappings: ['800-53 AT-2', '800-53 PL-4']
+    verify: Inspect training materials and confirm staff training completion before deployment.

@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "b9d73667d720365f618f12fe4f33c96103f490ceba3cf2eb2b517471a6520ac2",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P3",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "A collections user with an active account looked up one restricted tax record outside their assigned caseload. No approved ticket or business note supports it, and there are 4 prior alerts. Intel shows no bad IP match, the access was during normal hours, and only one row was accessed, so this is a moderate concern."
+  }
+}

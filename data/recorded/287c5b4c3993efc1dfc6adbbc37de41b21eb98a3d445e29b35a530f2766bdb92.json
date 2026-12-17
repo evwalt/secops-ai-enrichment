@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "287c5b4c3993efc1dfc6adbbc37de41b21eb98a3d445e29b35a530f2766bdb92",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "prior_alerts",
+      "intel",
+      "caseload"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active IT admin looked up one restricted tax record that matches their own account or address. No approved ticket or business purpose is documented, and there is one prior alert. Intel is clean and the activity was during normal hours from a managed browser. The rule is P2 (high), so it stays at P2 pending verification."
+  }
+}

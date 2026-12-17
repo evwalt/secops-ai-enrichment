@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "3d8377ea48933623d7dcc2630090d107128edb1b524991c54a4a9d6a29ae7b19",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review caseload assignment",
+      "preserve audit evidence"
+    ],
+    "summary": "An active customer service user looked up one restricted tax record outside their assigned caseload. There is no approved ticket or business note, and the account has 4 prior alerts. Intel shows no malicious indicators. I raised the priority above the rule's P3 because the access is unsupported and the data is restricted."
+  }
+}

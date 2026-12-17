@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "ab5abf0008de872c244562a326a495b0c3c31a9af607689759ad50daf2b2653b",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "intel",
+      "prior_alerts"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "review sign-in history",
+      "confirm account status",
+      "verify asset patch status",
+      "preserve audit evidence"
+    ],
+    "summary": "Sign-in to the identity gateway by an active auditor account came from an unmanaged browser and a simulated known-bad address. No approved ticket exists, and the asset has high data criticality. Intel lists a known exploited CVE for context. There are no prior alerts. The rule is P2, so it stays at P2."
+  }
+}

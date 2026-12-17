@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "301b30e9bd705c987ceb383b1a7c83eb7eca483a32ceb74e55e2ff1f8b7bafda",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P4",
+    "recommended_next_steps": [
+      "verify ticket approval",
+      "review caseload assignment",
+      "review sign-in history",
+      "verify business purpose"
+    ],
+    "summary": "An active auditor made a single lookup of one restricted tax record outside their assigned caseload. An approved ticket notes a cross-team handoff. There are no intel hits and no after-hours, high-profile or own-account indicators. Five prior alerts warrant a quick check."
+  }
+}

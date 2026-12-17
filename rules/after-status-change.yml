@@ -1,0 +1,7 @@
+id: after-status-change
+title: Tax record access after transfer or separation
+technique: T1078
+severity: high
+logic:
+  - action|in: [lookup, view, export, bulk_query]
+    staff_status|in: [transferred, separated]

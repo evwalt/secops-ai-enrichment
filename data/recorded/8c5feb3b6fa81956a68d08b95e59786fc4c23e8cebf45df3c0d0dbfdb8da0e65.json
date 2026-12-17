@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "8c5feb3b6fa81956a68d08b95e59786fc4c23e8cebf45df3c0d0dbfdb8da0e65",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "intel",
+      "caseload",
+      "prior_alerts"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "review sign-in history",
+      "confirm account status",
+      "verify asset patch status",
+      "verify ticket approval"
+    ],
+    "summary": "Sign-in to the identity gateway (high data criticality) from an unmanaged browser, matching a simulated bad IP. No approved ticket, no caseload assignment, no prior alerts. Intel notes CVE-2023-4966 as known exploited. Only 1 row accessed, so no clear sign of data exposure yet."
+  }
+}

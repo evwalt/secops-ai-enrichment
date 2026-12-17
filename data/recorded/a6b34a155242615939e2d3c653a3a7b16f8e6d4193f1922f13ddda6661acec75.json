@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "a6b34a155242615939e2d3c653a3a7b16f8e6d4193f1922f13ddda6661acec75",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "After-hours bulk query of 400 restricted tax records by an active customer service user with no approved ticket, no caseload assignment, and 6 prior alerts. No threat intel match. The activity is unsupported and suggests possible unauthorized collection, so the P2 rule priority stays."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "d39f86422d393151cf5de531fc00bf59694ee1846e47b2d2dbe2ce4fd6526e9b",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "prior_alerts",
+      "intel",
+      "caseload"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active auditor looked up one restricted tax record on their own or a same-address account. There was no approved ticket or business note, and the activity was not after hours. Intel shows no bad IP or exploited CVE, and there is one prior alert. The rule is P2 and cannot be lowered without ticket support."
+  }
+}

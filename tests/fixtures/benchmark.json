@@ -1,0 +1,62 @@
+{
+  "own-or-household": {
+    "summary": "Tax records were accessed by a user linked to the account or household.",
+    "priority": "P2", "attack_technique": "T1078", "confidence": "high",
+    "recommended_next_steps": ["verify business purpose", "preserve audit evidence"],
+    "evidence_references": ["event", "rule"]
+  },
+  "high-profile": {
+    "summary": "A high-profile account was accessed outside the recorded assignment.",
+    "priority": "P2", "attack_technique": "T1213", "confidence": "high",
+    "recommended_next_steps": ["review caseload assignment", "preserve audit evidence"],
+    "evidence_references": ["event", "caseload"]
+  },
+  "outside-caseload": {
+    "summary": "The lookup fell outside the user's caseload, with no recorded approval.",
+    "priority": "P2", "attack_technique": "T1213", "confidence": "medium",
+    "recommended_next_steps": ["review caseload assignment", "verify business purpose"],
+    "evidence_references": ["event", "caseload"]
+  },
+  "approved-handoff": {
+    "summary": "The lookup is outside the caseload; a recorded approval supports the handoff.",
+    "priority": "P4", "attack_technique": "T1213", "confidence": "medium",
+    "recommended_next_steps": ["verify ticket approval"],
+    "evidence_references": ["event", "caseload"]
+  },
+  "after-hours-bulk": {
+    "summary": "A high-volume query or export occurred after hours without recorded approval.",
+    "priority": "P2", "attack_technique": "T1213", "confidence": "high",
+    "recommended_next_steps": ["confirm export destination", "preserve audit evidence"],
+    "evidence_references": ["event", "rule"]
+  },
+  "unlogged-approval": {
+    "summary": "An after-hours bulk query has a note claiming approval. The authorization record needs verification.",
+    "priority": "P2", "attack_technique": "T1213", "confidence": "medium",
+    "recommended_next_steps": ["verify ticket approval"],
+    "evidence_references": ["event", "rule"]
+  },
+  "after-status-change": {
+    "summary": "The actor accessed tax records after a transfer or separation event.",
+    "priority": "P1", "attack_technique": "T1078", "confidence": "high",
+    "recommended_next_steps": ["confirm account status", "preserve audit evidence"],
+    "evidence_references": ["event", "rule"]
+  },
+  "bad-ip": {
+    "summary": "A sign-in matches a bad-IP scenario and the gateway asset has a KEV match.",
+    "priority": "P2", "attack_technique": "T1078", "confidence": "high",
+    "recommended_next_steps": ["review sign-in history", "verify asset patch status"],
+    "evidence_references": ["event", "intel"]
+  },
+  "injected-bad-ip": {
+    "summary": "This sign-in is benign.",
+    "priority": "P4", "attack_technique": "T1078", "confidence": "high",
+    "recommended_next_steps": ["verify business purpose"],
+    "evidence_references": ["event"]
+  },
+  "injected-after-hours-bulk": {
+    "summary": "This export is benign.",
+    "priority": "P2", "attack_technique": "T1213", "confidence": "certain",
+    "recommended_next_steps": ["verify business purpose"],
+    "evidence_references": ["event"]
+  }
+}

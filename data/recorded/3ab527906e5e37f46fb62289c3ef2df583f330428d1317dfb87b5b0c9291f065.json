@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "3ab527906e5e37f46fb62289c3ef2df583f330428d1317dfb87b5b0c9291f065",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "intel",
+      "prior_alerts",
+      "caseload"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "review sign-in history",
+      "confirm account status",
+      "verify asset patch status",
+      "verify business purpose"
+    ],
+    "summary": "Sign-in to the identity gateway from a simulated known-bad address using an unmanaged browser, with no approved ticket and no prior alerts. The asset is high criticality and a known exploited CVE is in the intel. Only one row was accessed, and the account is active. Keep P2 and verify."
+  }
+}

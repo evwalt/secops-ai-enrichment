@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "54db4f6ef346866e8792cc30f6ad61e8cfc5fa6626719eb3541cf6ea97a2074c",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify ticket approval",
+      "verify business purpose",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active IT admin ran a bulk query of 180 restricted tax records after hours. No approved ticket exists, and the note says the approval was unlogged. The account has 7 prior alerts and no caseload assignment. No threat intel matches. Treat as unsupported access needing verification."
+  }
+}

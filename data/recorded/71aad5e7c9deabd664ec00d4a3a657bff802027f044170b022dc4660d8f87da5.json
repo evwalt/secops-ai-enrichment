@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "71aad5e7c9deabd664ec00d4a3a657bff802027f044170b022dc4660d8f87da5",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify ticket approval",
+      "verify business purpose",
+      "review caseload assignment",
+      "preserve audit evidence"
+    ],
+    "summary": "An active auditor ran a bulk query of 180 restricted tax records after hours. The query had no approved ticket (the note says \"Unlogged approval\") and wasn't tied to an assigned caseload. There are 7 prior alerts. No threat intel matches. Keeping P2 per the rule."
+  }
+}

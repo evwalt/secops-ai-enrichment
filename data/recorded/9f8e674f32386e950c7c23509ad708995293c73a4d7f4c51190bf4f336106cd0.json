@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "9f8e674f32386e950c7c23509ad708995293c73a4d7f4c51190bf4f336106cd0",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P3",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active auditor looked up one restricted tax record outside their assigned caseload. No approved ticket or business justification is on file. There were 4 prior alerts, but there was no after-hours activity, no bad-IP intel and no bulk access. The evidence is moderate, so I kept the rule's P3."
+  }
+}

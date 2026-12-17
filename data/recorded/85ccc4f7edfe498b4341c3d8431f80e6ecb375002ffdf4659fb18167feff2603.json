@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "85ccc4f7edfe498b4341c3d8431f80e6ecb375002ffdf4659fb18167feff2603",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review caseload assignment",
+      "preserve audit evidence"
+    ],
+    "summary": "An active IT admin viewed one restricted tax record linked to a same-address taxpayer account. There is no approved ticket, no business purpose note, and no caseload assignment. Two prior alerts exist. Intel shows no bad IP match. The P2 rule priority stays."
+  }
+}

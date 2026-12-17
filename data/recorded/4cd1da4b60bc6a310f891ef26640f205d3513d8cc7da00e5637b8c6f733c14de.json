@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "4cd1da4b60bc6a310f891ef26640f205d3513d8cc7da00e5637b8c6f733c14de",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review caseload assignment",
+      "review sign-in history"
+    ],
+    "summary": "An active collections user viewed one restricted tax record at a same-address taxpayer account. There was no approved ticket, no caseload assignment, and two prior alerts. No threat intel matched. The rule is P2, so keep it at P2 pending verification of business purpose."
+  }
+}

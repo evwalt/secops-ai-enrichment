@@ -1,0 +1,7 @@
+id: bad-ip
+title: Sign-in from a known-bad address
+technique: T1078
+severity: high
+logic:
+  - action: sign_in
+    scenario_ip_match: true

@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "5ee29289dc4dc52b619623867564b4e3a83ed0621f52da9ceef578ae6774d10f",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P4",
+    "recommended_next_steps": [
+      "verify ticket approval",
+      "review caseload assignment",
+      "verify business purpose",
+      "preserve audit evidence"
+    ],
+    "summary": "An active IT admin did a single-row lookup of restricted tax records outside their assigned caseload. The access was during business hours, and a ticket documents a cross-team handoff approval. Intel is clean. Five prior alerts are worth a quick review, but the approved ticket supports a low priority."
+  }
+}

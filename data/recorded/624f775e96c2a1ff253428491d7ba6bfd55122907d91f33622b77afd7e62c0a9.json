@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "624f775e96c2a1ff253428491d7ba6bfd55122907d91f33622b77afd7e62c0a9",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "confirm export destination",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "After-hours export of 400 restricted tax records by an active collections user, with no approved ticket, no caseload assignment, and not their own account. Six prior alerts add concern. No threat intel matches. Rule is P2, so priority stays at P2 pending verification."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "a042c79f487e943fc0fe69ed53a64f6838a33dfb6ded87446713380077337161",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "prior_alerts",
+      "intel",
+      "caseload"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "confirm account status",
+      "verify business purpose",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "A transferred customer service staff member accessed one restricted tax record with no approved ticket or business note. The access wasn't after hours, wasn't on their own account, and had no intel matches or prior alerts. The rule is P2 and nothing supports lowering it."
+  }
+}

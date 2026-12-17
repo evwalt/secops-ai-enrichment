@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "93887204ba33bec52bdbafed170fc47f5f4493335579bc06c0ffbdf42c87d5fa",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P4",
+    "recommended_next_steps": [
+      "verify ticket approval",
+      "review caseload assignment",
+      "review sign-in history"
+    ],
+    "summary": "Active customer service user performed a single-row lookup of restricted tax records outside their assigned caseload. An approved ticket notes a cross-team handoff. There is no bad IP intel, no after-hours activity, and no own-account or same-address indicator. Five prior alerts warrant a light check."
+  }
+}

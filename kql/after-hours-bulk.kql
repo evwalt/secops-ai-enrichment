@@ -1,0 +1,3 @@
+StateTaxAuditContext_CL
+| where Action in ("bulk_query", "export")
+| where AfterHours and RowsAccessed >= 100 and not(ApprovedTicket)

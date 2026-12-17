@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "ee6dcc206e8dcdc101ff7a9ebbb4d4e9d4f70a4417224a0b001f147a19364a7c",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "prior_alerts",
+      "caseload",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "confirm account status",
+      "verify business purpose",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "A customer service user whose staff status is transferred viewed one restricted tax record row. There is no approved ticket or business justification, and the account is not the user's own. Intel shows no bad IP match, and there is one prior alert. Keep P2 per the rule."
+  }
+}

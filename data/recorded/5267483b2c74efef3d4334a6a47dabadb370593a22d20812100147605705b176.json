@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "5267483b2c74efef3d4334a6a47dabadb370593a22d20812100147605705b176",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "confirm account status",
+      "verify business purpose",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "A transferred auditor viewed one restricted tax record. No approved ticket or business note supports it. The account isn't the user's own, and the access wasn't after hours. Intel and prior alerts are clean. The rule is P2 and can't go lower, so keep P2 pending verification."
+  }
+}

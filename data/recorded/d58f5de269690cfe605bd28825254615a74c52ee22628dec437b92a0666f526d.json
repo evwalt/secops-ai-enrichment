@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "d58f5de269690cfe605bd28825254615a74c52ee22628dec437b92a0666f526d",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active IT admin looked up one restricted record for a high-profile taxpayer account. The account was not assigned to them, there was no approved ticket, and it wasn't their own account. Three prior alerts exist, and no threat intel matches. The evidence suggests unsupported access, though it doesn't confirm misuse."
+  }
+}

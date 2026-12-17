@@ -1,0 +1,9 @@
+id: own-or-household
+title: Access to own or same-address taxpayer account
+technique: T1078
+severity: high
+logic:
+  - action|in: [lookup, view]
+    own_account: true
+  - action|in: [lookup, view]
+    same_address: true

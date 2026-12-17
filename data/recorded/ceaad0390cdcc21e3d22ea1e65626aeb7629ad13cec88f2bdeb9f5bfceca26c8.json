@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "ceaad0390cdcc21e3d22ea1e65626aeb7629ad13cec88f2bdeb9f5bfceca26c8",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "review caseload assignment",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active auditor looked up one restricted record for a high-profile taxpayer account. The auditor wasn't assigned to it, no approved ticket exists, and there were 3 prior alerts. Intel shows nothing malicious, and the access was a single row during business hours. Nothing yet shows exfiltration, so analyst verification is needed."
+  }
+}

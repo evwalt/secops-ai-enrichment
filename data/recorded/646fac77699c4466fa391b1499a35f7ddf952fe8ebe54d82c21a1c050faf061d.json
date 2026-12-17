@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "646fac77699c4466fa391b1499a35f7ddf952fe8ebe54d82c21a1c050faf061d",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "confirm account status",
+      "verify business purpose",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "A transferred customer service staff member viewed one restricted tax record. The record wasn't their own account, and no approved ticket or business note supports it. The rule is P2 and no intel or prior alerts add risk, so keep P2 pending verification."
+  }
+}

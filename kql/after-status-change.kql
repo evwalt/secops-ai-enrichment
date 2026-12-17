@@ -1,0 +1,3 @@
+StateTaxAuditContext_CL
+| where Action in ("lookup", "view", "export", "bulk_query")
+| where StaffStatus in ("transferred", "separated")

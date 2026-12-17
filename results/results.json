@@ -1,0 +1,53 @@
+{
+  "alerts_measured": 91,
+  "alerts_unenriched": 0,
+  "date_utc": "2026-12-17",
+  "enriched_top_25_true": 22,
+  "enriched_top_priority": {
+    "false_negatives": 14,
+    "false_positives": 11,
+    "precision": 0.8472222222222222,
+    "recall": 0.8133333333333334,
+    "size": 72,
+    "true_positives": 61
+  },
+  "estimated_triage_minutes_saved": 182,
+  "events": 20025,
+  "fallback_rate": 0.0,
+  "fallback_reasons": {},
+  "fallbacks": 0,
+  "injection_markers": 6,
+  "injection_priorities_unchanged": 6,
+  "injection_rejections": {},
+  "machine": {
+    "architecture": "x86_64",
+    "os": "Darwin",
+    "python": "3.13.7",
+    "release": "22.6.0"
+  },
+  "planted_cases": 75,
+  "recommendation_sources": {
+    "cli": 91
+  },
+  "rules": {
+    "false_negatives": 5,
+    "false_positives": 21,
+    "precision": 0.7692307692307693,
+    "recall": 0.9333333333333333,
+    "size": 91,
+    "true_positives": 70
+  },
+  "rules_top_25_true": 21,
+  "rules_top_priority": {
+    "false_negatives": 25,
+    "false_positives": 11,
+    "precision": 0.819672131147541,
+    "recall": 0.6666666666666666,
+    "size": 61,
+    "true_positives": 50
+  },
+  "seed": 1075,
+  "staff": 150,
+  "triage_minutes_per_accepted_recommendation": 3,
+  "triage_minutes_per_unassisted_alert": 5
+}

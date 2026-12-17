@@ -1,0 +1,99 @@
+control_id,framework,reference,link
+AIS-01,IRS Publication 1075 (Rev. 11-2021),Section 1.2 Authorized Use of FTI,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-01,NIST SP 800-53 Rev. 5,SC-28 Protection of Information at Rest,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-01,NIST SP 800-53 Rev. 5,SI-12 Information Management and Retention,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-01,NIST SP 800-53 Rev. 5,PT-2 Authority to Process Personally Identifiable Information,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-01,California SAM,5310.2 Limiting Collection,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-01,California SAM,5310.3 Limiting Use and Disclosure,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-01,OWASP Top 10 for LLM Applications 2025,LLM02:2025 Sensitive Information Disclosure,https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/
+AIS-01,NIST AI 600-1,Section 2.4 Data Privacy,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+AIS-01,MITRE ATLAS,AML.T0057 LLM Data Leakage,https://atlas.mitre.org/
+AIS-02,California SAM,5305.8 Provisions for Agreements with State and Non-State Entities,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-02,California SAM,5315.1 System and Services Acquisition,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-02,California SAM,5315.8 Information Asset Connections,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-02,California SAM,4986.9 GenAI Procurement,https://www.dgs.ca.gov/Resources/SAM/TOC/4900/4986-9
+AIS-02,IRS Publication 1075 (Rev. 11-2021),Section 1.9.4 Disclosing FTI to Contractors or Sub-Contractors,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-02,IRS Publication 1075 (Rev. 11-2021),Section 2.C.7 Offshore Operations,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-02,IRS Publication 1075 (Rev. 11-2021),Section 2.C.9 Service Level Agreements (SLA),https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-02,IRS Publication 1075 (Rev. 11-2021),Section 3.3.1 Cloud Computing,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-02,NIST SP 800-53 Rev. 5,SA-9 External System Services,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-02,NIST SP 800-53 Rev. 5,SC-7 Boundary Protection,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-02,NIST SP 800-53 Rev. 5,CA-3 Information Exchange,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-02,CISA/NSA Deploying AI Systems Securely (2024),Secure the deployment environment,https://www.cisa.gov/news-events/alerts/2024/04/15/joint-guidance-deploying-ai-systems-securely
+AIS-03,NIST SP 800-53 Rev. 5,SI-10 Information Input Validation,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-03,OWASP Top 10 for LLM Applications 2025,LLM01:2025 Prompt Injection,https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+AIS-03,MITRE ATLAS,"AML.T0051 LLM Prompt Injection (.000 Direct, .001 Indirect)",https://atlas.mitre.org/
+AIS-03,NIST AI 600-1,Section 2.9 Information Security,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+AIS-04,NIST SP 800-53 Rev. 5,SI-10 Information Input Validation,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-04,NIST SP 800-53 Rev. 5,SI-15 Information Output Filtering,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-04,OWASP Top 10 for LLM Applications 2025,LLM05:2025 Improper Output Handling,https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/
+AIS-04,OWASP Top 10 for LLM Applications 2025,LLM09:2025 Misinformation,https://genai.owasp.org/llmrisk/llm092025-misinformation/
+AIS-04,NIST AI 600-1,Section 2.2 Confabulation,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+AIS-05,NIST SP 800-53 Rev. 5,AC-6 Least Privilege,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-05,OWASP Top 10 for LLM Applications 2025,LLM06:2025 Excessive Agency,https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+AIS-05,NIST AI RMF 1.0,Govern function,https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf
+AIS-05,NIST AI 600-1,Section 2.7 Human-AI Configuration,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+AIS-05,SIMM 5305-F (March 2024),"Part 2, Section 3(f) Level of Autonomy",https://cdt.ca.gov/policy/simm/
+AIS-06,NIST SP 800-53 Rev. 5,AC-3 Access Enforcement,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-06,NIST SP 800-53 Rev. 5,AC-6 Least Privilege,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-06,OWASP Top 10 for LLM Applications 2025,LLM06:2025 Excessive Agency,https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+AIS-06,MITRE ATLAS,AML.T0053 AI Agent Tool Invocation,https://atlas.mitre.org/
+AIS-06,IRS Publication 1075 (Rev. 11-2021),Section 4.1 Access Control,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-06,CISA/NSA Deploying AI Systems Securely (2024),Enforce strict access controls,https://www.cisa.gov/news-events/alerts/2024/04/15/joint-guidance-deploying-ai-systems-securely
+AIS-07,NIST SP 800-53 Rev. 5,AU-2 Event Logging,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-07,NIST SP 800-53 Rev. 5,AU-3 Content of Audit Records,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-07,NIST SP 800-53 Rev. 5,AU-9 Protection of Audit Information,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-07,NIST SP 800-53 Rev. 5,AU-10 Non-repudiation,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-07,NIST SP 800-53 Rev. 5,AU-12 Audit Record Generation,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-07,IRS Publication 1075 (Rev. 11-2021),Section 2.C.1 General (auditing controls to detect browsing),https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-07,IRS Publication 1075 (Rev. 11-2021),Section 4.3 Audit and Accountability,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-07,California SAM,5335.2 Auditable Events,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-07,SIMM 5305-F (March 2024),"Part 2, Section 4(d) Logs in a non-proprietary format for a SIEM",https://cdt.ca.gov/policy/simm/
+AIS-08,NIST SP 800-53 Rev. 5,CA-7 Continuous Monitoring,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-08,NIST SP 800-53 Rev. 5,SI-4 System Monitoring,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-08,NIST AI RMF 1.0,Measure function,https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf
+AIS-08,California SAM,5335.1 Continuous Monitoring,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-08,SIMM 5305-F (March 2024),"Part 2, Section 4(c) Verify the risk level has not changed",https://cdt.ca.gov/policy/simm/
+AIS-08,CISA/NSA Deploying AI Systems Securely (2024),Actively monitor model behavior,https://www.cisa.gov/news-events/alerts/2024/04/15/joint-guidance-deploying-ai-systems-securely
+AIS-09,SIMM 5305-F (March 2024),Part 1 and Part 2,https://cdt.ca.gov/policy/simm/
+AIS-09,California SAM,"4986.9 GenAI Procurement (A.6, A.7)",https://www.dgs.ca.gov/Resources/SAM/TOC/4900/4986-9
+AIS-09,California SAM,5305.6 Risk Management,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-09,California SAM,5305.7 Risk Assessment,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-09,California SAM,5310.8 Privacy Threshold and Privacy Impact Assessments,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-09,NIST SP 800-53 Rev. 5,RA-3 Risk Assessment,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-09,NIST AI RMF 1.0,Map function,https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf
+AIS-09,IRS Publication 1075 (Rev. 11-2021),Section 3.3.1 Cloud Computing (annual assessment),https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-09,California Executive Order N-12-23,Order paragraphs 3.a and 3.d,https://www.gov.ca.gov/wp-content/uploads/2023/09/AI-EO-No.12-_-GGN-Signed.pdf
+AIS-10,NIST SP 800-53 Rev. 5,CA-8 Penetration Testing,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-10,NIST SP 800-53 Rev. 5,RA-5 Vulnerability Monitoring and Scanning,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-10,MITRE ATLAS,AML.T0051 LLM Prompt Injection,https://atlas.mitre.org/
+AIS-10,MITRE ATLAS,AML.T0043 Craft Adversarial Data,https://atlas.mitre.org/
+AIS-10,OWASP Top 10 for LLM Applications 2025,All ten risks,https://genai.owasp.org/llm-top-10/
+AIS-10,CISA/NSA Deploying AI Systems Securely (2024),Conduct audits and penetration testing,https://www.cisa.gov/news-events/alerts/2024/04/15/joint-guidance-deploying-ai-systems-securely
+AIS-11,NIST SP 800-53 Rev. 5,SR-3 Supply Chain Controls and Processes,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-11,NIST SP 800-53 Rev. 5,SR-6 Supplier Assessments and Reviews,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-11,NIST SP 800-53 Rev. 5,SA-9 External System Services,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-11,OWASP Top 10 for LLM Applications 2025,LLM03:2025 Supply Chain,https://genai.owasp.org/llmrisk/llm032025-supply-chain/
+AIS-11,NIST AI 600-1,Section 2.12 Value Chain and Component Integration,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+AIS-11,California SAM,4986.9 GenAI Procurement (B.1 to B.4),https://www.dgs.ca.gov/Resources/SAM/TOC/4900/4986-9
+AIS-11,California SAM,5305.8 Provisions for Agreements with State and Non-State Entities,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-11,California SAM,5315.1 System and Services Acquisition,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-11,MITRE ATLAS,AML.T0018 Manipulate AI Model,https://atlas.mitre.org/
+AIS-11,MITRE ATLAS,AML.T0058 Publish Poisoned Models,https://atlas.mitre.org/
+AIS-11,IRS Publication 1075 (Rev. 11-2021),Section 1.9.4 Disclosing FTI to Contractors or Sub-Contractors,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-12,NIST SP 800-53 Rev. 5,IR-4 Incident Handling,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-12,NIST SP 800-53 Rev. 5,IR-8 Incident Response Plan,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-12,IRS Publication 1075 (Rev. 11-2021),Section 1.8.2 General,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-12,IRS Publication 1075 (Rev. 11-2021),Section 1.8.3 Office of Safeguards Notification Process,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-12,IRS Publication 1075 (Rev. 11-2021),Section 1.8.4 Incident Response Procedures,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-12,California SAM,5340.3 Incident Handling,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-12,California SAM,5340.4 Incident Reporting,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-12,SIMM 5340-A,Information Security Incident Response and Reporting,https://www.cdt.ca.gov/policy/simm/
+AIS-12,California SAM,4986.9 GenAI Procurement (B.2),https://www.dgs.ca.gov/Resources/SAM/TOC/4900/4986-9
+AIS-13,NIST SP 800-53 Rev. 5,AT-2 Literacy Training and Awareness,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-13,NIST SP 800-53 Rev. 5,PL-4 Rules of Behavior,https://doi.org/10.6028/NIST.SP.800-53r5
+AIS-13,IRS Publication 1075 (Rev. 11-2021),Section 2.D.2 Training Requirements,https://www.irs.gov/pub/irs-pdf/p1075.pdf
+AIS-13,California SAM,5320.1 Security and Privacy Awareness,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-13,California SAM,5320.2 Security and Privacy Training,https://www.dgs.ca.gov/Resources/SAM/TOC/5300/Chapter-View
+AIS-13,NIST AI 600-1,Section 2.7 Human-AI Configuration,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+AIS-13,SIMM 5305-F (March 2024),"Part 2, Section 1 (training control)",https://cdt.ca.gov/policy/simm/

@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "e2d4718a4815397647dc3f08a6e69601387c722a3e1e7bada5caa8042c69a441",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P3",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "verify ticket approval",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active IT admin did a single-row lookup of restricted tax records outside their assigned caseload. No approved ticket or business justification is recorded, and the access was during normal hours. There are 4 prior alerts, but no threat intel matches. The evidence is limited, so this needs verification, not escalation."
+  }
+}

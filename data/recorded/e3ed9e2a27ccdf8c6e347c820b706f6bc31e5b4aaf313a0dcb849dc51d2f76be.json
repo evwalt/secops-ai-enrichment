@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "e3ed9e2a27ccdf8c6e347c820b706f6bc31e5b4aaf313a0dcb849dc51d2f76be",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "verify business purpose",
+      "confirm export destination",
+      "review sign-in history",
+      "preserve audit evidence"
+    ],
+    "summary": "An active IT admin exported 400 restricted tax records after hours (UTC) with no approved ticket and no business justification. The account isn't the user's own and no caseload assignment exists. There are 6 prior alerts and no threat intel match. The rule is P2, so it stays P2."
+  }
+}

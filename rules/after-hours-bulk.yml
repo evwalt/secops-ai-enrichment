@@ -1,0 +1,9 @@
+id: after-hours-bulk
+title: After-hours bulk access without an approved ticket
+technique: T1213
+severity: high
+logic:
+  - action|in: [bulk_query, export]
+    after_hours: true
+    rows_accessed|gte: 100
+    approved_ticket: false

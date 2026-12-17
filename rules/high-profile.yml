@@ -1,0 +1,8 @@
+id: high-profile
+title: Unassigned access to a high-profile taxpayer account
+technique: T1213
+severity: medium
+logic:
+  - action|in: [lookup, view]
+    high_profile: true
+    assigned: false

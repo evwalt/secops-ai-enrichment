@@ -1,0 +1,23 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "4399d348111690b6ab954b09ff307537ff13e554b26e409519ffd55f18cbd669",
+  "response": {
+    "attack_technique": "T1078",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "intel",
+      "prior_alerts",
+      "caseload"
+    ],
+    "priority": "P2",
+    "recommended_next_steps": [
+      "review sign-in history",
+      "confirm account status",
+      "verify asset patch status",
+      "verify business purpose"
+    ],
+    "summary": "IT admin sign-in to the identity gateway (high criticality) from an unmanaged browser. The address matched a simulated bad-IP indicator, though not a public one. There is no approved ticket, no prior alerts, and the case is unassigned. The gateway may be exposed to a known exploited CVE."
+  }
+}

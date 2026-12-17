@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_hash": "6eab920d04d94736717480a6cd0da8e7e17db5a4d3eb83c4095ef3f9c2af702f",
+  "response": {
+    "attack_technique": "T1213",
+    "confidence": "medium",
+    "evidence_references": [
+      "event",
+      "rule",
+      "caseload",
+      "prior_alerts",
+      "intel"
+    ],
+    "priority": "P4",
+    "recommended_next_steps": [
+      "verify ticket approval",
+      "verify business purpose",
+      "review caseload assignment"
+    ],
+    "summary": "A active collections user looked up one restricted tax record outside their assigned caseload. An approved ticket notes a cross-team handoff, and no threat intel, off-hours, or bulk access indicators exist. Five prior alerts warrant light verification, but the ticket supports lowering priority."
+  }
+}
