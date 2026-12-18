@@ -7,3 +7,4 @@ out/
 data/intel/cache/
 
 .pytest-work/
+.venv-azure/
