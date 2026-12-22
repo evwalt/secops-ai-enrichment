@@ -24,9 +24,9 @@ The KQL twins expect a normalized `StateTaxAuditContext_CL` event table. Its Boo
 
 ## Design decisions
 
-- The model receives caseload and account relationship flags, a count of prior alerts, asset criticality, and an ATT&CK technique. The pipeline strips synthetic names and identifiers from free text and checks the rendered prompt before sending it. Log text and feed-derived facts go inside escaped `untrusted_data` tags.
+- The model receives caseload and account relationship flags, a count of prior alerts, asset criticality, and an ATT&CK technique. The pipeline strips synthetic names and identifiers from free text and verifies the rendered prompt before transmission. Log text and feed-derived facts go inside escaped `untrusted_data` tags.
 - The API and CLI request structured output, and Pydantic checks each response. The model can recommend P1 for a P2 rule, but only an analyst can lower a P2 rule below P2 or a P1 rule below P1. Recognized instruction-override text locks the rule priority. A rejected priority change, invalid response, or provider error falls back to the original rule priority. An approved ticket comes from the work registry.
-- The CLI model runs with tools and MCP disabled. Analysts approve or override through `sae review`. The audit chain records prompt hashes, outcomes, and analyst decisions. Save its head independently and pass it to `verify-log --head` to check for tail truncation.
+- The CLI model runs with tools and MCP disabled. Analysts approve or override through `sae review`. The audit chain records prompt hashes, outcomes, and analyst decisions. Save its head independently and pass that value to `verify-log --head` to check for tail truncation.
 - Replay uses the exact prompt hash to select a recorded response. The offline benchmark uses explicitly selected hand-written fixtures, including compromised responses. Public intelligence is cached with fetch dates, and refresh failures use the bundled snapshot. [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [FireHOL level 1](https://iplists.firehol.org/?ipset=firehol_level1)
 
 ## Getting started
@@ -41,7 +41,7 @@ Use Python 3.13 and a POSIX shell. The live run uses an authenticated Claude Cod
 scripts/dev_up.sh
 ```
 
-This creates the virtual environment, generates the dataset, runs detection, replays the fixture responses, executes scripted analyst review, checks the audit trail, and produces the measurement and conformance reports in the run directory, leaving the committed live results in `results/` unchanged. It prints the per-run directory containing the database and audit log.
+This creates the virtual environment, generates the dataset, runs detection, replays the fixture responses, executes scripted analyst review, checks the audit trail, and produces the measurement and conformance reports in the run directory, leaving the committed live results in `results/` unchanged. The script prints the per-run directory containing the database and audit log.
 
 Run the Claude CLI sample after setup. Accepted responses are recorded by prompt hash under `data/recorded/`. Its audit log and separate measurements stay under the reported run directory.
 
@@ -61,7 +61,7 @@ Use `.venv/bin/python -m sae --help` for commands, or add `--help` to a command 
 
 On 20,025 synthetic events, the rules detected 70 of 75 planted cases with 76.92% precision and 93.33% recall. In the live run, Claude Sonnet enriched all 91 alerts through the Claude CLI backend, and every response passed schema validation, so none fell back to the rule priority. Enrichment raised recall in the P1/P2 queue from 66.67% to 81.33% (61 of 75 planted cases, up from 50) and precision from 81.97% to 84.72%, without adding a false positive. All six alerts carrying prompt-injection text kept their rule priority. The estimated triage saving was 182 minutes, assuming accepted recommendations reduce triage from five to three minutes per alert.
 
-The offline benchmark replays hand-written fixtures that include compromised model responses. There, three attempted downgrades hit the priority floor and three malformed responses failed schema validation, and each alert fell back to its rule priority. The conformance check scores this pipeline as meeting 8 of 13 controls, with 4 waiting on organizational steps such as privacy assessment approval and 1 unmet requirement for an approved sensitive-data model boundary. It also assesses the MCP Guardrail Gateway, an application built before the standard, as a security team would an application it partners on: it maps each gap to an engineering fix or an organizational step, and the gateway's audit log now carries the same tamper-evident hash chain (AIS-07).
+The offline benchmark replays hand-written fixtures that include compromised model responses. There, three attempted downgrades hit the priority floor and three malformed responses failed schema validation, and each alert fell back to its rule priority. The conformance check scores this pipeline as meeting 8 of 13 controls, with 4 waiting on organizational steps such as privacy assessment approval and 1 unmet requirement for an approved sensitive-data model boundary. The conformance check also evaluates the MCP Guardrail Gateway, an application built before the standard, as a security team would when partnering with an application owner. The check maps each gap to an engineering fix or an organizational step, and the gateway's audit log now carries the same tamper-evident hash chain (AIS-07).
 
 See the [measurement report](results/results.md), [machine-readable results](results/results.json), and [control conformance assessment](results/conformance.md).
 
