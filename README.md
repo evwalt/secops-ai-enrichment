@@ -4,6 +4,8 @@ The State Tax Agency pipeline detects unauthorized access to taxpayer records in
 
 For nontechnical audiences, read the [leadership briefing](docs/briefing/leadership-brief.md) and the [plain-language analyst guide](docs/briefing/plain-language-summary.md).
 
+For decisions about emerging AI security technology, see the [research watch and decision log](docs/research/technology-watch.md) and [seven-option technology evaluation](docs/research/ai-secops-options.md).
+
 ## Overview
 
 The scenario covers the unauthorized access, inspection, or disclosure of tax information (UNAX) described in IRS Publication 1075. The fictional agency generates 30 days of synthetic sign-ins, taxpayer lookups, record views, bulk operations, and privilege changes across 150 staff. Planted cases include own-account access, same-address browsing, and access after separation. The generator includes approved after-hours work, assigned high-profile cases, and other look-alikes that exercise detection precision.

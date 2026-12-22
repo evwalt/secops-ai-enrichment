@@ -30,4 +30,4 @@ Existing rules offer predictable detection and remain the fallback. AI-assisted 
 
 Before using real taxpayer records, obtain the required privacy and security approvals, verify the model's approved information boundary, and test performance against representative operating conditions. Report detection quality, recommendation rejection rates, processing failures, analyst workload, and any attempted exposure of protected information to management. Proceed only if repeated tests show improved prioritization without additional false positives, protected data exposure, or missed urgent alerts.
 
-**Supporting evidence:** [Measured results](../../results/results.md) · [Control conformance assessment](../../results/conformance.md) · [Plain-language analyst guide](plain-language-summary.md)
+**Supporting evidence:** [Measured results](../../results/results.md) · [Control conformance assessment](../../results/conformance.md) · [Plain-language analyst guide](plain-language-summary.md) · [Emerging AI security research and recommendations](../research/technology-watch.md)

@@ -2,6 +2,8 @@
 
 Research brief and recommendation. Facts were gathered from public sources on 2026-12-17 (the access date for every link below). Statements marked **uncertain** could not be confirmed on the primary page, and a buyer should verify them with the vendor in writing before relying on them.
 
+For subsequent research findings, evaluation experiments, and decision criteria, see the [technology watch and decision log](technology-watch.md).
+
 ## Question
 
 Which AI capabilities can help the State Tax Agency's security operations center triage alerts about unauthorized access to taxpayer records, given that the source logs contain federal tax information (FTI) and personal information?
