@@ -2,6 +2,8 @@
 
 The State Tax Agency pipeline detects unauthorized access to taxpayer records in enterprise audit logs and turns rule alerts into evidence-linked recommendations for incident responders. A measured replay shows which cases reach the front of the queue and how the system handles compromised model responses.
 
+For nontechnical audiences, read the [leadership briefing](docs/briefing/leadership-brief.md) and the [plain-language analyst guide](docs/briefing/plain-language-summary.md).
+
 ## Overview
 
 The scenario covers the unauthorized access, inspection, or disclosure of tax information (UNAX) described in IRS Publication 1075. The fictional agency generates 30 days of synthetic sign-ins, taxpayer lookups, record views, bulk operations, and privilege changes across 150 staff. Planted cases include own-account access, same-address browsing, and access after separation. The generator includes approved after-hours work, assigned high-profile cases, and other look-alikes that exercise detection precision.
@@ -59,7 +61,7 @@ Use `.venv/bin/python -m sae --help` for commands, or add `--help` to a command 
 
 On 20,025 synthetic events, the rules detected 70 of 75 planted cases with 76.92% precision and 93.33% recall. In the live run, Claude Sonnet enriched all 91 alerts through the Claude CLI backend, and every response passed schema validation, so none fell back to the rule priority. Enrichment raised recall in the P1/P2 queue from 66.67% to 81.33% (61 of 75 planted cases, up from 50) and precision from 81.97% to 84.72%, without adding a false positive. All six alerts carrying prompt-injection text kept their rule priority. The estimated triage saving was 182 minutes, assuming accepted recommendations reduce triage from five to three minutes per alert.
 
-The offline benchmark replays hand-written fixtures that include compromised model responses. There, three attempted downgrades hit the priority floor and three malformed responses failed schema validation, and each alert fell back to its rule priority. The conformance check scores this pipeline as meeting 8 of 13 controls, with 4 waiting on organizational steps such as privacy assessment approval. It also assesses the MCP Guardrail Gateway, an application built before the standard, as a security team would an application it partners on: it maps each gap to an engineering fix or an organizational step, and the gateway's audit log now carries the same tamper-evident hash chain (AIS-07).
+The offline benchmark replays hand-written fixtures that include compromised model responses. There, three attempted downgrades hit the priority floor and three malformed responses failed schema validation, and each alert fell back to its rule priority. The conformance check scores this pipeline as meeting 8 of 13 controls, with 4 waiting on organizational steps such as privacy assessment approval and 1 unmet requirement for an approved sensitive-data model boundary. It also assesses the MCP Guardrail Gateway, an application built before the standard, as a security team would an application it partners on: it maps each gap to an engineering fix or an organizational step, and the gateway's audit log now carries the same tamper-evident hash chain (AIS-07).
 
 See the [measurement report](results/results.md), [machine-readable results](results/results.json), and [control conformance assessment](results/conformance.md).
 
